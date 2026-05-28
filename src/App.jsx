@@ -342,6 +342,7 @@ export default function App() {
           labels={labels}
           isFinishDisabled={isFinishDisabled}
           hasBullInputThisRound={hasBullInputThisRound}
+          roundInputs={roundInputs} 
         />
       )}
 
@@ -474,6 +475,7 @@ function MainView({
   labels,
   isFinishDisabled,
   hasBullInputThisRound,
+  roundInputs,
 }) {
   return (
     <main className="flex-1 flex flex-col animate-in fade-in duration-300">
